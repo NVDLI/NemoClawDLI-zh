@@ -20,7 +20,7 @@
 随后把这些理念与当前的智能体框架联系起来。您将从一次 API 调用起步，逐步学习智能体协作、有依据的检索、
 深度规划，以及如何使用 OpenClaw、NVIDIA NemoClaw™ 和 OpenShell 实现安全部署。
 
-每节课都是可编辑的浏览器练习。后续模块使用 NemoClaw 和 OpenShell 在本地运行智能体并观察其行为，无需 Brev launchable。
+每节课都是可编辑的浏览器练习。后续模块使用 NemoClaw 和 OpenShell 在本地运行智能体并观察其行为。
 
 > **注意：** 本仓库发布课程及其验证工具。NemoClaw 及其运行时仍是外部依赖项。
 
