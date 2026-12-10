@@ -12,9 +12,7 @@
 ---
 
 > **这是 NeMoClaw DLI 课程的中文版本**。
-> 本仓库针对 **non-Brev 本地部署（WSL2 + Docker 和 DGX Spark Station）** 进行了适配，并提供简体中文课程内容。
-> 英文上游源码请参阅
-> [`NVDLI/NemoClawDLI`](https://github.com/NVDLI/NemoClawDLI)。
+> 本仓库针对 **本地部署（WSL2 + Docker 和 DGX Spark Station）** 进行了适配，并提供简体中文课程内容。
 
 ## 课程简介
 
@@ -60,17 +58,16 @@
 可在简体中文和 English 之间切换。中文源文件位于 [`i18n/zh/web`](i18n/zh/web)，英文源文件位于
 [`web`](web)。模型练习需要使用学员自行提供的 NVIDIA API 密钥。
 
-**在这个本地 non-Brev 分支中：** 模块 3 和模块 4 连接本地的 openshell-sandbox Docker 容器，
-而不是 Brev launchable。支持 Windows 11 + WSL2 + Docker（不要求 GPU）和 DGX Spark Station
+**在这个本地部署的分支中：** 模块 3 和模块 4 连接本地的 openshell-sandbox Docker 容器，支持 Windows 11 + WSL2 + Docker（不要求 GPU）和 DGX Spark Station
 （原生 Ubuntu Linux，GPU 可选）。打开课程页面前，请运行 `bash start_proxies.sh` 启动所有服务；
 完整说明请参阅 [`LOCAL_STARTUP_GUIDE.md`](LOCAL_STARTUP_GUIDE.md)。
 
 面向学员的版本是一个静态浏览器站点，不会捆绑学员凭据。NemoClaw 产品和运行时是外部依赖项，
 不属于本课程仓库发布的内容。
 
-## 在本地运行（non-Brev）
+## 在本地运行
 
-本分支无需 Brev launchable，支持以下两个平台：
+本分支支持以下两个平台：
 
 - **Windows 11 + WSL2 + Docker**：所有服务均在 WSL2 的 Ubuntu 24.04 中运行。
 - **DGX Spark Station（原生 Ubuntu Linux）**：使用相同服务并通过原生 Docker 运行；可以直接从 DGX
